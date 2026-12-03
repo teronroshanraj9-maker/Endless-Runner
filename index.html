@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#101827">
+  <title>Endless Runner</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #101827;
+      font-family: Arial, sans-serif;
+      touch-action: none;
+    }
+
+    #game-container {
+      position: fixed;
+      inset: 0;
+      overflow: hidden;
+    }
+
+    #game-container canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    #hud {
+      position: absolute;
+      top: 20px;
+      left: 15px;
+      right: 15px;
+      display: flex;
+      justify-content: space-between;
+      color: white;
+      font-size: 18px;
+      font-weight: bold;
+      pointer-events: none;
+    }
+
+    #menu {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      background: rgba(5, 12, 25, 0.65);
+      text-align: center;
+      padding: 20px;
+    }
+
+    #menu h1 {
+      font-size: 38px;
+      margin-bottom: 8px;
+    }
+
+    #menu p {
+      color: #d1d5db;
+    }
+
+    button {
+      border: none;
+      border-radius: 12px;
+      padding: 14px 30px;
+      background: #16c784;
+      color: #071b13;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    #controls {
+      position: absolute;
+      bottom: 25px;
+      left: 0;
+      right: 0;
+      display: flex;
+      justify-content: space-around;
+      pointer-events: none;
+    }
+
+    #controls button {
+      pointer-events: auto;
+      width: 65px;
+      height: 55px;
+      padding: 0;
+      background: rgba(255,255,255,0.8);
+    }
+
+    .hidden {
+      display: none !important;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="game-container"></div>
+
+  <div id="hud">
+    <span>Score: <span id="score">0</span></span>
+    <span>Coins: <span id="coins">0</span></span>
+  </div>
+
+  <div id="menu">
+    <h1>ENDLESS RUNNER</h1>
+    <p>Your 3D running adventure starts here!</p>
+    <button id="start-button">START GAME</button>
+  </div>
+
+  <div id="controls">
+    <button id="left-button">◀</button>
+    <button id="jump-button">▲</button>
+    <button id="right-button">▶</button>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+  </html>
+  
